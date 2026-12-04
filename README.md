@@ -1,32 +1,44 @@
-# Lattice Architecture
+# Lattice: Decentralized Privacy-Preserving Authentication & Session Security Architecture
 
-**Status:** Public Executive Summary  
-**Author:** Max Gecse  
-**Date:** December 5, 2026  
-**License:** Open Standard Proposal (See LICENSE for details)
+**Author:** Max Gecse — Principal Cybersecurity Architect  
+**Status:** Public Executive Summary (v1.0)  
+**Date:** December 4, 2026  
+**License:** All Rights Reserved (See `LICENSE` for details)  
+**Contact & Inquiries:** [https://blackanalytica.com](https://blackanalytica.com)
+
+---
 
 ## Overview
-Lattice is a decentralized, privacy-preserving authentication and session security architecture designed to resolve the tension between user privacy and platform security. It enables individuals to prove eligibility and unique personhood across independent services without revealing personally identifiable information (PII) or creating cross-service correlation trails.
 
-## Key Features
-- **Sybil Resistance:** Prevents fake accounts via privacy-preserving deduplication without central tracking.
-- **Unlinkable Pseudonyms:** Users derive isolated, domain-specific aliases (`nym`) from a single hardware-protected root secret.
-- **Hardware-Bound Sessions:** Authentication relies on phishing-resistant passkeys (WebAuthn/FIDO2) and Device Bound Session Credentials (DBSC), anchored to TPM/Secure Enclave.
-- **EU Compliance:** Fully aligned with **eIDAS 2.0**, **GDPR**, and the **European Digital Identity Wallet (EUDIW)** framework.
-- **Quantum Readiness:** Crypto-agile design with a phased migration path to Post-Quantum Cryptography (PQC).
+**Lattice** is a decentralized, privacy-preserving authentication, Sybil-resistance, and hardware-bound session security architecture designed to resolve the tension between user privacy and platform security. It enables individuals to prove eligibility and unique personhood across independent services without revealing personally identifiable information (PII) or creating cross-service correlation trails.
 
-## Architecture Pillars
-1. **Local-First Identity Sovereignty:** Sensitive attributes remain in the user's encrypted wallet.
-2. **Zero-Knowledge Proofs:** Services receive only cryptographic proofs of eligibility (e.g., age > 18), not underlying data.
-3. **Hardware-Bound Integrity:** Session tokens expire quickly and cannot be replayed from unauthorized endpoints.
+This repository hosts the public **Executive Summary** (`Lattice_ID_Executive_Summary.pdf`) and high-level architectural overview.
 
-## Documentation
-- [Lattice: Public Architecture Abstract & Whitepaper Summary](./Lattice_ID_Executive_Summary.pdf)
+---
 
-## Contact
-For technical licensing, advisory, or full specification access:
-- **Email:** contact@blackanalytica.com
-- **Web:** https://blackanalytica.com
+## High-Level Architecture (Conceptual Data Separation)
 
-## Disclaimer
-This repository contains a high-level conceptual abstract. Detailed cryptographic constructions, protocol state machines, and proprietary implementation specifications remain the intellectual property of the author.
+Lattice enforces strict separation of duties between identity verification, uniqueness enforcement, and service authentication so no single entity holds a global view of user activity:
+
+```mermaid
+flowchart LR
+    subgraph User["User Environment (Hardware-Backed)"]
+        SE["Secure Element\n(TPM / Secure Enclave)"]
+        Wallet["Encrypted Identity Wallet\n(Local Root Secret)"]
+    end
+
+    subgraph Federation["Federated Trust Layer"]
+        Issuer["Accredited Issuers\n(One-Time Verification)"]
+        Dedup["Decentralized Dedup Layer\n(Blind Uniqueness Check)"]
+    end
+
+    subgraph Services["Independent Relying Parties"]
+        RP_A["Service A\n(Scoped Pseudonym A)"]
+        RP_B["Service B\n(Scoped Pseudonym B)"]
+    end
+
+    Issuer <-->|"Blind Issuance\n(No Service Visibility)"| Wallet
+    Issuer <-->|"Blinded Uniqueness\nVerification"| Dedup
+    SE <-->|"Hardware Key Binding\n(Passkeys & DBSC)"| Wallet
+    Wallet -->|"ZK Predicate Proof +\nUnlinkable Pseudonym A"| RP_A
+    Wallet -->|"ZK Predicate Proof +\nUnlinkable Pseudonym B"| RP_B

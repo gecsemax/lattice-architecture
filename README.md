@@ -5,8 +5,7 @@
 [![Status: Open Public Standard](https://img.shields.io/badge/Status-Open%20Public%20Standard-blue.svg)](#documentation)
 
 **Author:** Max Gecse, Principal Cybersecurity Architect ([blackanalytica.com](https://blackanalytica.com))  
-**ORCID:** [0009-0008-3296-XXXX](https://orcid.org/) *(replace with your full 16-digit ORCID)*
-
+**ORCID:** https://orcid.org/0009-0008-3294-1119
 ---
 
 ## Overview

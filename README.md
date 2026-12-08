@@ -1,3 +1,5 @@
+https://doi.org/10.5281/zenodo.24983020
+
 # Lattice: Decentralized Privacy-Preserving Authentication & Session Security Architecture
 
 **Author:** Max Gecse — Principal Cybersecurity Architect  

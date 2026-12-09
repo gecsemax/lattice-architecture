@@ -19,12 +19,10 @@ Modern digital identity architectures force a false trade-off between user priva
 > **Terminology note:** The codename **Lattice** refers to the multi-zone trust mesh topology. It is distinct from post-quantum *lattice-based* cryptographic primitives (ML-KEM, ML-DSA, SLH-DSA, LaBRADOR), which appear in the §10 migration roadmap.
 
 ---
-
 ## Repository Contents
 
-- **[Lattice Architecture Specification (v1.7)](./Lattice_Architecture_Specification_v1.7.pdf)**: the complete blueprint, covering Trust Zones (`Z1`–`Z5`), issuance and Threshold-OPRF deduplication, presentation and device-binding bridge proofs, DBSC session continuity, formal invariants (`I-1`–`I-6`), the residual threat matrix, unobservable ZK accumulator revocation, and post-quantum migration.
-- **[Executive Summary](./Lattice_Architecture_Executive_Summary.pdf)**: a high-level overview and alignment with eIDAS 2.0 and GDPR data minimization principles.
-
+- **[Lattice Architecture Specification (v1.7)](./Lattice%20Architecture%20Specification%20%28v1.7%29%20%282%29.pdf)**: the complete blueprint, covering Trust Zones (`Z1`–`Z5`), issuance and Threshold-OPRF deduplication, presentation and device-binding bridge proofs, DBSC session continuity, formal invariants (`I-1`–`I-6`), the residual threat matrix, unobservable ZK accumulator revocation, and post-quantum migration.
+- **[Executive Summary](./Lattice%20Architecture%20Executive%20Summary.pdf)**: a high-level overview and alignment with eIDAS 2.0 and GDPR data minimization principles.
 ---
 
 ## Core Architectural Pillars

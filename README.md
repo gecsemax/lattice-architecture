@@ -75,3 +75,8 @@ If you reference or build upon this specification, please cite:
   doi         = {10.5281/zenodo.24983020},
   url         = {[https://doi.org/10.5281/zenodo.24983020](https://doi.org/10.5281/zenodo.24983020)}
 }
+---
+
+## License
+
+> Licensed under the MIT License. Copyright (c) 2026 Max Gecse. See the LICENSE file for details.

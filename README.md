@@ -23,9 +23,14 @@ Most identity systems make users choose between privacy and security. Centralize
 
 ## Repository Contents
 
+
 - **[UPAS Architecture Specification (v1.8)](./UPAS_Architecture_Specification_v1.8.pdf)**: the current specification. It covers trust zones (`Z1`–`Z5`), issuance and Threshold-OPRF deduplication, presentation and device-binding proofs, the end-to-end protocol flow, DBSC sessions, security goals (`I-1`–`I-6`), the threat matrix, revocation, post-quantum migration and open problems.
-- **[Lattice Architecture Specification (v1.7)](./archive/Lattice_Architecture_Specification_v1.7.pdf)**: the previous version, kept for reference.
-- **[Executive Summary](./archive/Lattice_Executive_Summary_v1.7.pdf)**: a high-level summary written for v1.7, not yet updated for v1.8.
+- **[Lattice Architecture Specification (v1.7)](./archive/Lattice%20Architecture%20Specification%20%28v1.7%29%20%282%29.pdf)**: the previous version, kept for reference.
+- **[Executive Summary](./archive/Lattice%20Architecture%20Executive%20Summary.pdf)**: a high-level summary written for v1.7, not yet updated for v1.8.
+
+---
+
+## Core Architectural Pillars
 
 ---
 

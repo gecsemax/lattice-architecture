@@ -7,6 +7,7 @@
 [![Author](https://img.shields.io/badge/Author-Max%20Gecse%20%7C%20Blackanalytica-black.svg)](https://blackanalytica.com)
 
 **Author:** Max Gecse, Principal Cybersecurity Architect (https://blackanalytica.com)  
+**IETF & Specification Inquiries:** `ietf@blackanalytica.com`  
 **Latest version:** v1.9 (review draft, December 2026)  
 **IETF Internet-Draft:** `draft-gecse-upas-architecture-00` (Individual Submission, 2026-12-11; `https://datatracker.ietf.org/doc/draft-gecse-upas-architecture/`)  
 **Previous versions:** v1.8 (archived at `10.5281/zenodo.25076322`) · v1.7, published as *Lattice* (archived at `10.5281/zenodo.24983020`)  
@@ -43,7 +44,7 @@ UPAS v1.9 is a review draft and an open architectural blueprint, not a deployed 
 - §11 documents open problems, including blind-issuance P-256 curve-point and range validity proofs over 128-bit limbs, formal composition of `π_bridge` with `nym_RP` and `π_link`, zero-knowledge hardware key attestation, `Z3` key rotation, multi-nationality deduplication, public log batch metadata, witness update sizing, `Z2` issuer accreditation, `Z3`/OHTTP operational independence and funding, and recovery UX.
 - Out-of-band account rental, coercion, multiple citizenships, endpoint OS compromise, and reset/renewal edge cases are bounded rather than eliminated and tracked in §6–§7.
 
-Feedback, critique, and review from the cryptography and identity community are welcome. Please open an issue.
+Feedback, critique, and review from the cryptography and identity community are welcome. Please open an issue or write to `ietf@blackanalytica.com`.
 
 ## Changelog
 

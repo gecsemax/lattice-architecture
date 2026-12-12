@@ -2,7 +2,7 @@
 
 **Author:** Max Gecse, Principal Cybersecurity Architect (https://blackanalytica.com)  
 **Latest version:** v1.9 (review draft, December 2026)  
-**IETF Internet-Draft:** `draft-gecse-upas-architecture-00` (Individual Submission, 2026-12-11) — [Datatracker](https://datatracker.ietf.org/doc/draft-gecse-upas-architecture/) · [TXT](https://www.ietf.org/archive/id/draft-gecse-upas-architecture-00.txt) · [HTML](https://www.ietf.org/archive/id/draft-gecse-upas-architecture-00.html)  
+**IETF Internet-Draft:** `draft-gecse-upas-architecture-00` (Individual Submission, 2026-12-11; `https://datatracker.ietf.org/doc/draft-gecse-upas-architecture/`)  
 **Previous versions:** v1.8 (archived at `10.5281/zenodo.25076322`) · v1.7, published as *Lattice* (archived at `10.5281/zenodo.24983020`)  
 **ORCID:** `0009-0008-3294-1119`
 
@@ -17,7 +17,7 @@ UPAS separates one-time personhood deduplication from day-to-day authentication 
 ## Repository Contents
 
 - **UPAS Architecture Specification (v1.9 review draft):** Covers trust zones (`Z1`–`Z5`), `upas-profile-1`, issuance and Threshold-OPRF deduplication, `nym_RP` and the circuit-free device-binding proof (`π_bridge`), the end-to-end flow, WebAuthn and DBSC sessions, security goals (`I-1`–`I-6`), threat model and residual risks, revocation epochs, infrastructure hardening, post-quantum migration, and open problems.
-- **IETF Internet-Draft (`draft-gecse-upas-architecture-00`):** Individual submission snapshot published on 2026-12-11 (`https://datatracker.ietf.org/doc/draft-gecse-upas-architecture/`), representing the IETF submission baseline alongside ongoing working revisions in this repository.
+- **IETF Internet-Draft (`draft-gecse-upas-architecture-00`):** Individual submission snapshot published on 2026-12-11 as the IETF baseline alongside ongoing working revisions in this repository.
 - **Earlier versions (`archive/`):** `v1.8` and `v1.7` (*Lattice*) kept for reference.
 
 ## Core Architectural Pillars

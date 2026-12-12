@@ -1,5 +1,11 @@
 # UPAS: Unlinkable Personhood & Authentication Stack
 
+[![IETF Draft](https://img.shields.io/badge/IETF-draft--gecse--upas--architecture--00-blue.svg)](https://datatracker.ietf.org/doc/draft-gecse-upas-architecture/)
+[![Version](https://img.shields.io/badge/version-v1.9%20review%20draft-informational.svg)](#changelog)
+[![Zenodo](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25076322-blue.svg)](https://doi.org/10.5281/zenodo.25076322)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0008--3294--1119-A6CE39.svg)](https://orcid.org/0009-0008-3294-1119)
+[![Author](https://img.shields.io/badge/Author-Max%20Gecse%20%7C%20Blackanalytica-black.svg)](https://blackanalytica.com)
+
 **Author:** Max Gecse, Principal Cybersecurity Architect (https://blackanalytica.com)  
 **Latest version:** v1.9 (review draft, December 2026)  
 **IETF Internet-Draft:** `draft-gecse-upas-architecture-00` (Individual Submission, 2026-12-11; `https://datatracker.ietf.org/doc/draft-gecse-upas-architecture/`)  
